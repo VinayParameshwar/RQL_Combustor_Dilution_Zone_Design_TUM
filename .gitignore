@@ -1,0 +1,7 @@
+# Ignore everything
+*
+
+# Allow only markdown and PDF files
+!*.md
+!*.pdf
+!.gitignore
