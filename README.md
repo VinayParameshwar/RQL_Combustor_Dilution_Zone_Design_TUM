@@ -73,14 +73,6 @@ This project develops two **MATLAB-based computational tools** for the design an
 
 ---
 
-## Full Report & Results
-
-A complete thesis report including detailed results, figures, and analysis is available upon request for academic purposes. Please feel free to reach out directly.
-
-> The full MATLAB source code and report for this project are maintained in a private repository as they form part of ongoing research at TUM. This repository serves as a public academic overview of the work undertaken.
-
----
-
 ## Author
 
 **Vinay Parameshwar**
